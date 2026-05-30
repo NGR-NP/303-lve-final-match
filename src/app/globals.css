@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
 
 @theme {
   --color-background: #111317;
@@ -40,17 +43,31 @@
     border: 2px solid rgba(255, 255, 255, 0.05);
   }
   .text-gradient {
-    background: linear-gradient(to right, var(--color-primary), var(--color-primary-container), var(--color-primary));
+    background: linear-gradient(
+      to right,
+      var(--color-primary),
+      var(--color-primary-container),
+      var(--color-primary)
+    );
     background-size: 200% auto;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     animation: shine 3s linear infinite;
   }
   .bg-gradient-arsenal {
-    background: radial-gradient(circle at center, rgba(219, 0, 7, 0.8) 0%, transparent 70%);
+    background: radial-gradient(
+      circle at center,
+      rgba(219, 0, 7, 0.8) 0%,
+      transparent 70%
+    );
   }
   .bg-gradient-dark {
-    background: linear-gradient(180deg, transparent 0%, #111317 80%, #111317 100%);
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      #111317 80%,
+      #111317 100%
+    );
   }
   .glow-red {
     box-shadow: 0 0 80px rgba(219, 0, 7, 0.5);
@@ -62,9 +79,15 @@
 }
 
 @keyframes shine {
-  to { background-position: 200% center; }
+  to {
+    background-position: 200% center;
+  }
 }
 @keyframes morph {
-  0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
-  100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  0% {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  }
+  100% {
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  }
 }

@@ -24,7 +24,7 @@ export default function CountdownTimer() {
         setTimeLeft({
           days: Math.floor(distance / (1000 * 60 * 60 * 24)),
           hours: Math.floor(
-            (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60),
           ),
           minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
           seconds: Math.floor((distance % (1000 * 60)) / 1000),
@@ -42,7 +42,7 @@ export default function CountdownTimer() {
 
   return (
     <section className="px-margin-mobile md:px-margin-desktop py-8 relative z-30 -mt-12 md:-mt-16 max-w-container-max mx-auto">
-      <div className="bg-surface-container-high/80 backdrop-blur-xl border border-white/10 rounded-[3rem] p-8 md:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
+      <div className="bg-linear-to-b from-surface-container-high/10 to-primary-container/10 backdrop-blur-xl border border-white/20 rounded-[3rem] p-8 md:p-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-8">
         <div className="flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-4 text-primary">
           <div className="bg-primary/20 p-4 rounded-full">
             <Timer size={32} />

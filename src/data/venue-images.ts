@@ -1,0 +1,15 @@
+export const VENUE_IMAGES = [
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v1.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v2.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v3.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v4.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v5.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v6.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v7.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v8.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v9.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v10.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v11.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v12.png",
+  "https://umiepupbgmzxhvatxhve.supabase.co/storage/v1/object/public/303lve/img/v13.png",
+];
